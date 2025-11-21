@@ -1,0 +1,5 @@
+{
+  "name": "Reddit Ranker & Analyzer",
+  "description": "A Lovable-style web application that aggregates, ranks, and visualizes Reddit communities using AI to overcome native sorting limitations.",
+  "requestFramePermissions": []
+}
